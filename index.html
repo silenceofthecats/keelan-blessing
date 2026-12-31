@@ -621,12 +621,19 @@
 
       <div class="card">
         <div class="row-between" style="flex-wrap:wrap;margin-bottom:0.6rem;">
-          <h2 class="section-label">Quiet Preparation</h2>
+          <h2 class="section-label">Quiet Preparation &amp; Contact</h2>
           <button type="button" id="preparePrayerBtn" class="btn btn-primary">Prepare Your Heart · Pray Now</button>
         </div>
-        <p style="margin:0;font-size:0.88rem;color:var(--muted);">
-          To arrange a time in person or online, reach out directly through the contact details shared with you. When you're ready right now, take one slow breath and open the reflection prayer below.
+        <p style="margin:0 0 0.85rem;font-size:0.88rem;color:var(--muted);">
+          To arrange a time in person or online, reach out directly by email. When you're ready right now, take one slow breath and open the reflection prayer below.
         </p>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.6rem;padding:0.75rem 0.9rem;border-radius:12px;background:var(--surface);border:1px solid var(--border);">
+          <a href="mailto:Silenceofthecats78@gmail.com?subject=Baptism%20of%20the%20Holy%20Spirit" style="color:var(--accent);font-weight:600;text-decoration:none;word-break:break-all;">Silenceofthecats78@gmail.com</a>
+          <div style="display:flex;gap:0.5rem;margin-left:auto;flex-wrap:wrap;">
+            <a href="mailto:Silenceofthecats78@gmail.com?subject=Baptism%20of%20the%20Holy%20Spirit" class="btn btn-primary" style="text-decoration:none;">Send Email</a>
+            <button type="button" id="copyEmailBtn" class="btn">Copy Email</button>
+          </div>
+        </div>
       </div>
 
       <div id="prayerBox" class="card prayer-box">
@@ -678,7 +685,8 @@
     </section>
 
     <footer>
-      Encoded with respect for every tradition · Open page source or DevTools Console to inspect the silent layers ·
+      Contact: <a href="mailto:Silenceofthecats78@gmail.com?subject=Baptism%20of%20the%20Holy%20Spirit">Silenceofthecats78@gmail.com</a> ·
+      Encoded with respect for every tradition ·
       <a href="./blessing.json">blessing.json</a>
     </footer>
   </div>
@@ -803,6 +811,24 @@
       box.classList.add("show");
       document.getElementById("prayerTime").textContent = "Held in quiet prayer: " + new Date().toLocaleString();
       box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    // Copy contact email
+    document.getElementById("copyEmailBtn").addEventListener("click", (e) => {
+      const email = "Silenceofthecats78@gmail.com";
+      const btn = e.target;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          btn.textContent = "Copied";
+          setTimeout(() => (btn.textContent = "Copy Email"), 1600);
+        }).catch(() => {
+          btn.textContent = email;
+          setTimeout(() => (btn.textContent = "Copy Email"), 2500);
+        });
+      } else {
+        btn.textContent = email;
+        setTimeout(() => (btn.textContent = "Copy Email"), 2500);
+      }
     });
 
     // Seal
