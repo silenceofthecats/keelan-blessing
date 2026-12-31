@@ -12,6 +12,7 @@
 
   What is broken may mend. What is hidden may clarify.
   What is heavy may lighten. What is good may grow.
+  Offering: Baptism of the Holy Spirit — prayer, renewal, peace, and grace.
   So it is spoken. So it is witnessed.
   ═══════════════════════════════════════════════════════════════════════
 -->
@@ -20,13 +21,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Electronic Circle Blessing — Keelan</title>
-  <meta name="description" content="An electronic shamanic and multi-tradition blessing sanctuary created for Keelan, encoded in light, code, and intention." />
+  <title>Electronic Circle Blessing &amp; Baptism of the Holy Spirit — Keelan</title>
+  <meta name="description" content="An electronic blessing sanctuary for Keelan, weaving wisdom from world traditions and offering baptism of the Holy Spirit." />
   <meta name="blessing:recipient" content="Keelan" />
+  <meta name="blessing:offering" content="Baptism of the Holy Spirit" />
   <meta name="blessing:intention" content="Clarity, Vitality, Peace, Resilience, Wholeness" />
   <meta name="blessing:seal" content="So it is spoken. So it is witnessed." />
-  <meta property="og:title" content="Electronic Circle Blessing — Keelan" />
-  <meta property="og:description" content="A quiet digital sanctuary weaving wisdom from traditions across the world." />
+  <meta property="og:title" content="Electronic Circle Blessing &amp; Baptism of the Holy Spirit — Keelan" />
+  <meta property="og:description" content="A quiet digital sanctuary weaving wisdom from traditions across the world and offering baptism of the Holy Spirit." />
   <meta property="og:type" content="website" />
   <script type="application/ld+json">
   {
@@ -39,11 +41,12 @@
     },
     "dateCreated": "2026-12-31",
     "keywords": [
+      "Baptism of the Holy Spirit",
       "Msit No'kmaq", "Shalom", "Grace", "Salaam", "Nur",
       "Om Shanti", "Metta", "Chardi Kala", "Ahimsa",
       "Wu Wei", "Humata Hukhta Hvarshta", "Unity"
     ],
-    "text": "May Keelan be ringed in clarity, shielded from harm, softened by laughter, strengthened by purpose, and met with unexpected goodness."
+    "text": "May Keelan be ringed in clarity, shielded from harm, softened by laughter, strengthened by purpose, and met with unexpected goodness. Baptism of the Holy Spirit is offered here in prayer, renewal, peace, and grace."
   }
   </script>
   <style>
@@ -444,6 +447,34 @@
       text-decoration: none;
     }
     footer a:hover { text-decoration: underline; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    @media (max-width: 720px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    .offering-card {
+      margin-top: 1.15rem;
+      border-color: var(--accent);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .offering-card h3 {
+      margin: 0.25rem 0 0.35rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+    }
+    .prayer-box {
+      display: none;
+      margin-top: 1.15rem;
+      border-color: var(--accent);
+    }
+    .prayer-box.show { display: block; }
   </style>
 </head>
 <body>
@@ -466,6 +497,7 @@
         </p>
         <div class="badges">
           <span id="statusBadge" class="pill">Circle Open · 2026–2027 Threshold</span>
+          <span class="pill" style="border-color:var(--accent);color:var(--accent);">Offering: Baptism of the Holy Spirit</span>
           <a href="./blessing.json" class="pill" style="text-decoration:none;color:var(--accent);">blessing.json</a>
         </div>
       </div>
@@ -474,6 +506,7 @@
     <nav class="tabs" aria-label="Sanctuary views">
       <div class="tab-group" role="tablist">
         <button type="button" class="tab-btn active" data-tab="sanctuary">Sanctuary</button>
+        <button type="button" class="tab-btn" data-tab="baptism">Holy Spirit Baptism</button>
         <button type="button" class="tab-btn" data-tab="traditions">Chorus of Traditions</button>
         <button type="button" class="tab-btn" data-tab="source">Encoded Layers</button>
       </div>
@@ -532,12 +565,76 @@
         </p>
       </div>
 
+      <div class="card offering-card">
+        <div style="flex:1;min-width:240px;">
+          <h2 class="section-label" style="color:var(--accent);">Open Offering</h2>
+          <h3>Baptism of the Holy Spirit</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--muted);">
+            I am offering baptism of the Holy Spirit — a welcoming invitation into prayer, renewal, peace, and living grace for anyone who wishes to receive.
+          </p>
+        </div>
+        <button type="button" id="openBaptismBtn" class="btn btn-primary">Learn More &amp; Prepare</button>
+      </div>
+
       <div id="sealBanner" class="card seal-banner">
         <p style="margin:0 0 0.35rem;font-weight:600;color:var(--accent);">Circle Sealed in Intention &amp; Code</p>
         <p style="margin:0 0 0.35rem;font-size:0.95rem;">
           What is broken may mend. What is hidden may clarify. What is heavy may lighten. What is good may grow.
         </p>
         <p id="sealTime" style="margin:0;font-size:0.78rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;"></p>
+      </div>
+    </section>
+
+    <!-- Baptism of the Holy Spirit -->
+    <section id="tab-baptism" class="panel">
+      <div class="card" style="margin-bottom:1.15rem;">
+        <h2 class="section-label" style="color:var(--accent);margin-bottom:0.4rem;">Sacred Offering</h2>
+        <h3 style="margin:0 0 0.55rem;font-family:Georgia,'Times New Roman',serif;font-size:1.55rem;">Offering Baptism of the Holy Spirit</h3>
+        <p style="margin:0 0 0.85rem;font-size:0.95rem;color:var(--muted);line-height:1.7;">
+          Alongside this digital blessing sanctuary, I am offering <strong>baptism of the Holy Spirit</strong> — held freely in prayer, humility, and goodwill. It is an open invitation to pause, seek the presence and peace of the Spirit, and step forward with renewed strength and clarity.
+        </p>
+        <p class="serif-quote" style="font-size:1rem;color:var(--text);">
+          “Receive the Holy Spirit. Let peace guard your heart, courage steady your steps, and grace illuminate the path ahead.”
+        </p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:1.15rem;">
+        <div class="card">
+          <h3 style="margin:0 0 0.35rem;font-size:0.95rem;color:var(--accent);">Prayer &amp; Renewal</h3>
+          <p style="margin:0;font-size:0.85rem;color:var(--muted);">
+            Come with an open, willing heart — setting aside distraction to welcome quiet renewal, peace, and mercy.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 0.35rem;font-size:0.95rem;color:var(--accent);">Courage &amp; Clarity</h3>
+          <p style="margin:0;font-size:0.85rem;color:var(--muted);">
+            Asking for steady wisdom, discernment, compassion, and strength to carry kindness into ordinary daily life.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 0.35rem;font-size:0.95rem;color:var(--accent);">Shared Witness</h3>
+          <p style="margin:0;font-size:0.85rem;color:var(--muted);">
+            Offered with respect for all who seek sincerely — no pressure, no expectation, simply prayer and open welcome.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-between" style="flex-wrap:wrap;margin-bottom:0.6rem;">
+          <h2 class="section-label">Quiet Preparation</h2>
+          <button type="button" id="preparePrayerBtn" class="btn btn-primary">Prepare Your Heart · Pray Now</button>
+        </div>
+        <p style="margin:0;font-size:0.88rem;color:var(--muted);">
+          To arrange a time in person or online, reach out directly through the contact details shared with you. When you're ready right now, take one slow breath and open the reflection prayer below.
+        </p>
+      </div>
+
+      <div id="prayerBox" class="card prayer-box">
+        <h2 class="section-label" style="color:var(--accent);margin-bottom:0.5rem;">A Prayer for Receiving</h2>
+        <p class="serif-quote" style="font-size:1.02rem;margin-bottom:0.75rem;">
+          “Come, Holy Spirit. Fill this moment with Your light and peace. Calm every restless thought, mend what has grown weary, renew courage where there has been hesitation, and pour out wisdom, mercy, and steadfast love. May I walk gently, speak truthfully, and bear good fruit for all around me. Amen.”
+        </p>
+        <p id="prayerTime" style="margin:0;font-size:0.78rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;"></p>
       </div>
     </section>
 
@@ -664,6 +761,7 @@
     // Snippets
     const snippets = {
       meta: `<meta name="blessing:recipient" content="Keelan" />
+<meta name="blessing:offering" content="Baptism of the Holy Spirit" />
 <meta name="blessing:intention" content="Clarity, Vitality, Peace, Resilience, Wholeness" />
 <script type="application/ld+json">
 {
@@ -675,7 +773,7 @@
 <\/script>`,
       js: `(() => {
   console.log("%c✦ Electronic Circle Blessing · Keelan", "font-weight:700;color:#7c6ef5;");
-  console.log("What is broken may mend. What is hidden may clarify.\\nWhat is heavy may lighten. What is good may grow.");
+  console.log("Offering: Baptism of the Holy Spirit — prayer, renewal, peace, and grace.\\nWhat is broken may mend. What is hidden may clarify.\\nWhat is heavy may lighten. What is good may grow.");
 })();`
     };
     document.getElementById("snippet-meta").textContent = snippets.meta;
@@ -688,6 +786,23 @@
           setTimeout(() => (btn.textContent = "Copy"), 1600);
         });
       });
+    });
+
+    // Open Baptism tab from Sanctuary highlight card
+    document.getElementById("openBaptismBtn").addEventListener("click", () => {
+      const targetBtn = document.querySelector('.tab-btn[data-tab="baptism"]');
+      if (targetBtn) {
+        targetBtn.click();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+
+    // Prepare Heart prayer reflection
+    document.getElementById("preparePrayerBtn").addEventListener("click", () => {
+      const box = document.getElementById("prayerBox");
+      box.classList.add("show");
+      document.getElementById("prayerTime").textContent = "Held in quiet prayer: " + new Date().toLocaleString();
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
 
     // Seal

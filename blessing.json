@@ -2,6 +2,17 @@
   "type": "ElectronicCircleBlessing",
   "recipient": "Keelan",
   "dateCreated": "2026-12-31",
+  "offerings": [
+    {
+      "name": "Baptism of the Holy Spirit",
+      "summary": "Offering prayer for baptism of the Holy Spirit — a welcoming invitation into renewal, peace, clarity, courage, and living grace.",
+      "pillars": [
+        "Prayer & Renewal",
+        "Courage & Clarity",
+        "Shared Witness"
+      ]
+    }
+  ],
   "intentions": [
     "Clarity",
     "Vitality",
