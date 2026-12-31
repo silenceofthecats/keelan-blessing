@@ -1,0 +1,782 @@
+<!--
+  ═══════════════════════════════════════════════════════════════════════
+  ELECTRONIC CIRCLE BLESSING
+  For  : Keelan
+  Date : December 31, 2026 (Threshold of the New Year)
+
+  By spark and circuit, by wind and wire, by the unseen pulse that
+  carries thought across distance in an instant — this circle is opened.
+
+  Msit No'kmaq · Shalom · Grace · Salaam & Nur · Om Shanti · Metta ·
+  Chardi Kala · Ahimsa · Wu Wei · Humata, Hukhta, Hvarshta · Unity
+
+  What is broken may mend. What is hidden may clarify.
+  What is heavy may lighten. What is good may grow.
+  So it is spoken. So it is witnessed.
+  ═══════════════════════════════════════════════════════════════════════
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electronic Circle Blessing — Keelan</title>
+  <meta name="description" content="An electronic shamanic and multi-tradition blessing sanctuary created for Keelan, encoded in light, code, and intention." />
+  <meta name="blessing:recipient" content="Keelan" />
+  <meta name="blessing:intention" content="Clarity, Vitality, Peace, Resilience, Wholeness" />
+  <meta name="blessing:seal" content="So it is spoken. So it is witnessed." />
+  <meta property="og:title" content="Electronic Circle Blessing — Keelan" />
+  <meta property="og:description" content="A quiet digital sanctuary weaving wisdom from traditions across the world." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Electronic Circle Blessing for Keelan",
+    "about": {
+      "@type": "Person",
+      "givenName": "Keelan"
+    },
+    "dateCreated": "2026-12-31",
+    "keywords": [
+      "Msit No'kmaq", "Shalom", "Grace", "Salaam", "Nur",
+      "Om Shanti", "Metta", "Chardi Kala", "Ahimsa",
+      "Wu Wei", "Humata Hukhta Hvarshta", "Unity"
+    ],
+    "text": "May Keelan be ringed in clarity, shielded from harm, softened by laughter, strengthened by purpose, and met with unexpected goodness."
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --surface: #efece4;
+      --text: #1c1917;
+      --muted: #5c564f;
+      --accent: #5645c2;
+      --accent-fg: #ffffff;
+      --border: #e1dcd2;
+      --shadow: 0 10px 30px rgba(28, 25, 23, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1014;
+        --card: #171820;
+        --surface: #1f212c;
+        --text: #f2f0eb;
+        --muted: #a49f96;
+        --accent: #a698ff;
+        --accent-fg: #11101a;
+        --border: #2b2d3b;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+    [data-theme="light"] {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --surface: #efece4;
+      --text: #1c1917;
+      --muted: #5c564f;
+      --accent: #5645c2;
+      --accent-fg: #ffffff;
+      --border: #e1dcd2;
+      --shadow: 0 10px 30px rgba(28, 25, 23, 0.06);
+    }
+    [data-theme="dark"] {
+      --bg: #0f1014;
+      --card: #171820;
+      --surface: #1f212c;
+      --text: #f2f0eb;
+      --muted: #a49f96;
+      --accent: #a698ff;
+      --accent-fg: #11101a;
+      --border: #2b2d3b;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    header.hero {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    @media (max-width: 640px) {
+      header.hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+      }
+      .badges { justify-content: center; }
+    }
+    .emblem {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .halo {
+      position: absolute;
+      inset: 0;
+      border-radius: 999px;
+      border: 2px solid var(--accent);
+      animation: breathe 8s ease-in-out infinite;
+    }
+    .halo.paused {
+      animation: none;
+      opacity: 0.5;
+      transform: scale(1);
+    }
+    .mandala {
+      width: 96px;
+      height: 96px;
+      color: var(--accent);
+      animation: spin 90s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(0.92); opacity: 0.4; }
+      50% { transform: scale(1.07); opacity: 0.9; }
+    }
+    .eyebrow {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin: 0 0 0.4rem;
+      font-weight: 600;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.01em;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 56ch;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      align-items: center;
+    }
+    .pill {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.5rem;
+      overflow-x: auto;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .tab-group {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .tab-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 0.5rem 0.95rem;
+      border-radius: 10px;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover {
+      background: var(--surface);
+      color: var(--text);
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: var(--accent-fg);
+    }
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.78rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+    @media (max-width: 720px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    h2.section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--muted);
+      margin: 0;
+      font-weight: 600;
+    }
+    .row-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .compass {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      max-width: 260px;
+      margin: 0.75rem auto 1.1rem;
+    }
+    .dir-btn {
+      padding: 0.55rem 0.5rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .dir-btn:hover { border-color: var(--accent); }
+    .dir-btn.active {
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .callout {
+      padding: 1rem;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .callout-title {
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin: 0 0 0.3rem;
+    }
+    .callout-text {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .canvas-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.75rem 0 0.5rem;
+    }
+    canvas {
+      width: 100%;
+      max-width: 260px;
+      height: 140px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      justify-content: center;
+      margin-top: 0.5rem;
+    }
+    .btn {
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.55rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: all 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .name-card {
+      margin-top: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .serif-quote {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.12rem;
+      margin: 0.25rem 0 0;
+      line-height: 1.65;
+    }
+    .seal-banner {
+      display: none;
+      margin-top: 1.15rem;
+      text-align: center;
+      border-color: var(--accent);
+    }
+    .seal-banner.show { display: block; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+    .flt-btn {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+    }
+    .flt-btn.active {
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-color: var(--accent);
+    }
+    .tradition-card {
+      padding: 1.1rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+    .tradition-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+    .tradition-head h3 {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    .tradition-key {
+      font-size: 0.76rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tradition-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    pre {
+      margin: 0.65rem 0 0;
+      padding: 0.9rem 1rem;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      font-size: 0.78rem;
+      line-height: 1.55;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--text);
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="card hero">
+      <div class="emblem">
+        <div id="breathHalo" class="halo"></div>
+        <svg viewBox="0 0 120 120" class="mandala" aria-hidden="true">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity="0.6" />
+          <circle cx="60" cy="60" r="36" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.85" />
+          <polygon points="60,10 66,54 110,60 66,66 60,110 54,66 10,60 54,54" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.9" />
+          <circle cx="60" cy="60" r="5" fill="currentColor" />
+        </svg>
+      </div>
+      <div>
+        <p class="eyebrow">Electronic Circle · Sanctuary in Light &amp; Code</p>
+        <h1>Blessing for Keelan</h1>
+        <p class="lead">
+          A quiet digital ceremony weaving together wisdom from the world's great traditions — encoded into this page's HTML comments, metadata, structured data, and browser console.
+        </p>
+        <div class="badges">
+          <span id="statusBadge" class="pill">Circle Open · 2026–2027 Threshold</span>
+          <a href="./blessing.json" class="pill" style="text-decoration:none;color:var(--accent);">blessing.json</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Sanctuary views">
+      <div class="tab-group" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="sanctuary">Sanctuary</button>
+        <button type="button" class="tab-btn" data-tab="traditions">Chorus of Traditions</button>
+        <button type="button" class="tab-btn" data-tab="source">Encoded Layers</button>
+      </div>
+      <button type="button" id="themeToggle" class="theme-btn">Switch Theme</button>
+    </nav>
+
+    <!-- Sanctuary -->
+    <section id="tab-sanctuary" class="panel active">
+      <div class="grid-2">
+        <div class="card">
+          <div class="row-between">
+            <h2 class="section-label">Directions &amp; Center</h2>
+            <span id="dirLabel" style="font-size:0.78rem;font-weight:600;color:var(--accent);">Center</span>
+          </div>
+          <div class="compass">
+            <div></div>
+            <button type="button" class="dir-btn" data-dir="north">North</button>
+            <div></div>
+            <button type="button" class="dir-btn" data-dir="west">West</button>
+            <button type="button" class="dir-btn active" data-dir="center">Center</button>
+            <button type="button" class="dir-btn" data-dir="east">East</button>
+            <div></div>
+            <button type="button" class="dir-btn" data-dir="south">South</button>
+            <div></div>
+          </div>
+          <div class="callout">
+            <p id="dirTitle" class="callout-title">Sky Above, Earth Below &amp; Center Within</p>
+            <p id="dirText" class="callout-text">
+              May the ground beneath Keelan's feet be sure, the sky above be open, and the stillness within be unshakable.
+            </p>
+          </div>
+        </div>
+
+        <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <h2 class="section-label" style="margin-bottom:0.35rem;">Digital Drumbeat &amp; Breath</h2>
+            <p style="margin:0;font-size:0.8rem;color:var(--muted);">
+              A gentle 8-second cycle: breathe in as the signal expands, exhale as it softens.
+            </p>
+          </div>
+          <div class="canvas-box">
+            <canvas id="pulseCanvas" width="260" height="140"></canvas>
+            <div id="breathCue" style="font-size:0.88rem;font-weight:500;">Steady rhythm active</div>
+          </div>
+          <div class="actions">
+            <button type="button" id="toggleBreathBtn" class="btn">Pause Rhythm</button>
+            <button type="button" id="sealBtn" class="btn btn-primary">Seal the Blessing</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card name-card">
+        <h2 class="section-label">Spoken Blessing</h2>
+        <p class="serif-quote">
+          “May <strong>Keelan</strong> — slender flame, resilient spirit, quick to perceive and bright in shadow — be ringed in clarity, shielded from harm, softened by laughter, strengthened by purpose, and met with unexpected goodness in the year ahead.”
+        </p>
+      </div>
+
+      <div id="sealBanner" class="card seal-banner">
+        <p style="margin:0 0 0.35rem;font-weight:600;color:var(--accent);">Circle Sealed in Intention &amp; Code</p>
+        <p style="margin:0 0 0.35rem;font-size:0.95rem;">
+          What is broken may mend. What is hidden may clarify. What is heavy may lighten. What is good may grow.
+        </p>
+        <p id="sealTime" style="margin:0;font-size:0.78rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;"></p>
+      </div>
+    </section>
+
+    <!-- Traditions -->
+    <section id="tab-traditions" class="panel">
+      <div class="filters" id="traditionFilters">
+        <button type="button" class="flt-btn active" data-filter="all">All (12)</button>
+        <button type="button" class="flt-btn" data-filter="indigenous">Indigenous</button>
+        <button type="button" class="flt-btn" data-filter="abrahamic">Abrahamic</button>
+        <button type="button" class="flt-btn" data-filter="dharmic">Dharmic</button>
+        <button type="button" class="flt-btn" data-filter="east-asian">East Asian</button>
+        <button type="button" class="flt-btn" data-filter="ancient">Zoroastrian</button>
+      </div>
+      <div id="traditionGrid" class="grid-2"></div>
+    </section>
+
+    <!-- Encoded Layers -->
+    <section id="tab-source" class="panel">
+      <div class="card" style="margin-bottom:1.15rem;">
+        <h2 class="section-label" style="margin-bottom:0.4rem;">How This Blessing Lives in Code</h2>
+        <p style="margin:0;font-size:0.88rem;color:var(--muted);">
+          View the page source to read the HTML comment block and JSON-LD structured data, open your browser DevTools console to see the silent JavaScript greeting, or inspect <a href="./blessing.json" style="color:var(--accent);">blessing.json</a> directly.
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="row-between" style="margin-bottom:0;">
+            <h2 class="section-label">HTML Meta &amp; JSON-LD</h2>
+            <button type="button" class="btn copy-btn" data-copy="meta">Copy</button>
+          </div>
+          <pre><code id="snippet-meta"></code></pre>
+        </div>
+        <div class="card">
+          <div class="row-between" style="margin-bottom:0;">
+            <h2 class="section-label">Console Script (blessing.js)</h2>
+            <button type="button" class="btn copy-btn" data-copy="js">Copy</button>
+          </div>
+          <pre><code id="snippet-js"></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Encoded with respect for every tradition · Open page source or DevTools Console to inspect the silent layers ·
+      <a href="./blessing.json">blessing.json</a>
+    </footer>
+  </div>
+
+  <script src="./blessing.js"></script>
+  <script>
+    // Theme toggle
+    const themeToggle = document.getElementById("themeToggle");
+    themeToggle.addEventListener("click", () => {
+      const root = document.documentElement;
+      const cur = root.getAttribute("data-theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const next = cur ? (cur === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+      root.setAttribute("data-theme", next);
+      drawPulse();
+    });
+
+    // Tabs
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const panels = document.querySelectorAll(".panel");
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const t = btn.dataset.tab;
+        tabBtns.forEach((b) => b.classList.toggle("active", b.dataset.tab === t));
+        panels.forEach((p) => p.classList.toggle("active", p.id === "tab-" + t));
+        if (t === "sanctuary") drawPulse();
+      });
+    });
+
+    // Directions
+    const directions = {
+      east: { label: "East · Dawn", title: "First Pale Light of Morning", text: "Bring Keelan clarity of mind, fresh beginnings, and eyes that see opportunity where others see only fog." },
+      south: { label: "South · Hearth", title: "Warmth & Living Pulse", text: "Bring Keelan vitality in body, courage in action, steady passion, and shelter from cold days — both literal and inward." },
+      west: { label: "West · Tides", title: "Setting Sun & Deep Reflection", text: "Bring Keelan peace with what has passed, healing where old weights linger, and the quiet wisdom of letting go." },
+      north: { label: "North · Granite", title: "Endurance & Starlight", text: "Bring Keelan resilience, trustworthy companions, grounded judgment, and strength that bends with the wind without breaking." },
+      center: { label: "Center", title: "Sky Above, Earth Below & Center Within", text: "May the ground beneath Keelan's feet be sure, the sky above be open, and the stillness within be unshakable." }
+    };
+    document.querySelectorAll(".dir-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const k = btn.dataset.dir;
+        const d = directions[k];
+        document.getElementById("dirLabel").textContent = d.label;
+        document.getElementById("dirTitle").textContent = d.title;
+        document.getElementById("dirText").textContent = d.text;
+        document.querySelectorAll(".dir-btn").forEach((b) => b.classList.toggle("active", b.dataset.dir === k));
+      });
+    });
+
+    // Traditions
+    const traditions = [
+      { name: "Indigenous Wisdom", key: "Msit No'kmaq", group: "indigenous", text: "May Keelan walk in right relationship with the land, the waters, the ancestors, and all living relations. May he never feel alone on the earth that holds him." },
+      { name: "Judaism", key: "Shalom", group: "abrahamic", text: "May the Eternal bless Keelan and keep him; may the Divine countenance shine upon him and grant him Shalom — wholeness of being." },
+      { name: "Christianity", key: "Grace & Peace", group: "abrahamic", text: "May mercy follow Keelan all the days of his life. May he know the peace that surpasses understanding and a house built on steady rock." },
+      { name: "Islam", key: "Salaam & Nur", group: "abrahamic", text: "In the name of the Most Merciful: may Salaam surround Keelan's waking and resting, may Nur illuminate his choices, and may gratitude turn hardship into ease." },
+      { name: "Bahá'í Faith", key: "Unity & Lamp", group: "abrahamic", text: "May Keelan be a lamp unto those around him, drawing strength from the oneness of humanity and stepping toward a brighter, kinder horizon." },
+      { name: "Hinduism", key: "Om Shanti", group: "dharmic", text: "May ignorance fall away like mist at dawn. May wisdom, honest prosperity, and gentle joy abide in his home — peace in body, mind, and spirit." },
+      { name: "Buddhism", key: "Metta", group: "dharmic", text: "May Keelan be safe, healthy, peaceful, and live with ease. When sorrow visits, may it pass like clouds across an open sky." },
+      { name: "Sikhism", key: "Chardi Kala", group: "dharmic", text: "May Keelan walk in ever-rising spirits, bright resolve, and fearless kindness — serving truth with an open heart." },
+      { name: "Jainism", key: "Ahimsa", group: "dharmic", text: "May Keelan walk lightly upon the world with compassion for all living things, and may every creature — seen and unseen — be at peace around him." },
+      { name: "Daoism", key: "Wu Wei", group: "east-asian", text: "May Keelan move like water — soft enough to yield without harm, persistent enough to shape stone — balanced between rest and effort." },
+      { name: "Shinto & Confucianism", key: "Clear Heart", group: "east-asian", text: "May Keelan's spirit be kept bright like a swept courtyard after rain, and may loyalty, respect, and goodness flourish in family and community." },
+      { name: "Zoroastrianism", key: "Threefold Flame", group: "ancient", text: "May Keelan's life be anchored in Humata, Hukhta, Hvarshta — good thoughts, good words, and good deeds." }
+    ];
+    function renderTraditions(filter) {
+      const grid = document.getElementById("traditionGrid");
+      const list = filter === "all" ? traditions : traditions.filter((t) => t.group === filter);
+      grid.innerHTML = list.map((t) =>
+        `<article class="tradition-card"><div class="tradition-head"><h3>${t.name}</h3><span class="tradition-key">${t.key}</span></div><p>${t.text}</p></article>`
+      ).join("");
+    }
+    renderTraditions("all");
+    document.querySelectorAll(".flt-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const f = btn.dataset.filter;
+        document.querySelectorAll(".flt-btn").forEach((b) => b.classList.toggle("active", b.dataset.filter === f));
+        renderTraditions(f);
+      });
+    });
+
+    // Snippets
+    const snippets = {
+      meta: `<meta name="blessing:recipient" content="Keelan" />
+<meta name="blessing:intention" content="Clarity, Vitality, Peace, Resilience, Wholeness" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Electronic Circle Blessing for Keelan",
+  "about": { "@type": "Person", "givenName": "Keelan" }
+}
+<\/script>`,
+      js: `(() => {
+  console.log("%c✦ Electronic Circle Blessing · Keelan", "font-weight:700;color:#7c6ef5;");
+  console.log("What is broken may mend. What is hidden may clarify.\\nWhat is heavy may lighten. What is good may grow.");
+})();`
+    };
+    document.getElementById("snippet-meta").textContent = snippets.meta;
+    document.getElementById("snippet-js").textContent = snippets.js;
+    document.querySelectorAll(".copy-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const text = snippets[btn.dataset.copy];
+        navigator.clipboard?.writeText(text).then(() => {
+          btn.textContent = "Copied";
+          setTimeout(() => (btn.textContent = "Copy"), 1600);
+        });
+      });
+    });
+
+    // Seal
+    document.getElementById("sealBtn").addEventListener("click", () => {
+      const banner = document.getElementById("sealBanner");
+      banner.classList.add("show");
+      document.getElementById("statusBadge").textContent = "Circle Sealed · Active";
+      document.getElementById("sealTime").textContent = "Sealed: " + new Date().toLocaleString();
+      banner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    // Pulse Canvas
+    const canvas = document.getElementById("pulseCanvas");
+    const ctx = canvas.getContext("2d");
+    let running = true;
+    let phase = 0;
+    let last = performance.now();
+
+    function token(name, fallback) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+    }
+
+    function drawPulse(now) {
+      if (now) {
+        const dt = Math.min(0.1, (now - last) / 1000);
+        last = now;
+        if (running) phase += dt * (Math.PI * 2 / 8);
+      }
+      const w = canvas.width;
+      const h = canvas.height;
+      const cx = w / 2;
+      const cy = h / 2;
+      const wave = (Math.sin(phase - Math.PI / 2) + 1) / 2;
+      const accent = token("--accent", "#7c6ef5");
+      const text = token("--text", "#e5e7eb");
+
+      ctx.clearRect(0, 0, w, h);
+      for (let i = 0; i < 3; i++) {
+        ctx.beginPath();
+        ctx.arc(cx, cy, 20 + i * 16 + wave * 12, 0, Math.PI * 2);
+        ctx.strokeStyle = accent;
+        ctx.globalAlpha = Math.max(0.08, 0.36 - i * 0.1);
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      for (let x = 14; x < w - 14; x++) {
+        const nx = (x - cx) / 76;
+        const env = Math.exp(-nx * nx * 1.45);
+        const y = cy + Math.sin(x * 0.08 + phase * 3) * (10 + wave * 10) * env;
+        if (x === 14) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = accent;
+      ctx.globalAlpha = 0.78;
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, 4 + wave * 4, 0, Math.PI * 2);
+      ctx.fillStyle = text;
+      ctx.globalAlpha = 0.9;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+
+      const cue = document.getElementById("breathCue");
+      if (!running) cue.textContent = "Rhythm resting in stillness";
+      else cue.textContent = Math.cos(phase - Math.PI / 2) >= 0 ? "Inhale gently · drawing clarity" : "Exhale slowly · releasing weight";
+
+      if (running) requestAnimationFrame(drawPulse);
+    }
+
+    document.getElementById("toggleBreathBtn").addEventListener("click", (e) => {
+      running = !running;
+      const halo = document.getElementById("breathHalo");
+      halo.classList.toggle("paused", !running);
+      e.target.textContent = running ? "Pause Rhythm" : "Resume Rhythm";
+      if (running) {
+        last = performance.now();
+        requestAnimationFrame(drawPulse);
+      } else {
+        drawPulse();
+      }
+    });
+
+    if (window.matchMedia) {
+      window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => drawPulse());
+    }
+    requestAnimationFrame(drawPulse);
+  </script>
+</body>
+</html>

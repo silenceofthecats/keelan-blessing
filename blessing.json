@@ -1,0 +1,36 @@
+{
+  "type": "ElectronicCircleBlessing",
+  "recipient": "Keelan",
+  "dateCreated": "2026-12-31",
+  "intentions": [
+    "Clarity",
+    "Vitality",
+    "Peace",
+    "Resilience",
+    "Wholeness",
+    "Grace"
+  ],
+  "directions": {
+    "east": "Clarity of mind and fresh beginnings",
+    "south": "Vitality, courage, and warmth",
+    "west": "Peace with the past and healing",
+    "north": "Resilience, trusted companions, and grounded judgment",
+    "center": "Sure ground beneath, open sky above, stillness within"
+  },
+  "traditions": [
+    "Indigenous Wisdom (Msit No'kmaq)",
+    "Judaism (Shalom)",
+    "Christianity (Grace)",
+    "Islam (Salaam & Nur)",
+    "Bahá'í Faith (Unity)",
+    "Hinduism (Om Shanti)",
+    "Buddhism (Metta)",
+    "Sikhism (Chardi Kala)",
+    "Jainism (Ahimsa)",
+    "Daoism (Wu Wei)",
+    "Shinto & Confucianism (Clear Heart)",
+    "Zoroastrianism (Humata, Hukhta, Hvarshta)"
+  ],
+  "closing": "What is broken may mend. What is hidden may clarify. What is heavy may lighten. What is good may grow.",
+  "seal": "So it is spoken. So it is witnessed."
+}
